@@ -1,3 +1,16 @@
+/*
+Problem Statement:
+Implement a Simple Banking System in Java that allows users to:
+- Create new accounts with account number, holder's name, and initial deposit.
+- Deposit money to an existing account.
+- Withdraw money from an account with balance checks.
+- Check the balance and account details.
+The system should handle invalid operations gracefully such as duplicate account creation,
+account not found, and insufficient balance on withdrawal.
+This code is written independently without AI assistance.
+*/
+
+
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Scanner;
